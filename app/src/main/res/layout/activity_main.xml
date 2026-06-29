@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1E3A8A"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/roadContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="300dp"
+        android:layout_centerVertical="true"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/roadBackground1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:rotation="90"
+            android:scaleType="fitXY"
+            android:src="@drawable/road_background" />
+
+        <ImageView
+            android:id="@+id/roadBackground2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:scaleType="fitXY"
+            android:rotation="90"
+            android:src="@drawable/road_background" />
+
+        <ImageView
+            android:id="@+id/roadBackground3"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:scaleType="fitXY"
+            android:rotation="90"
+            android:src="@drawable/road_background" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/finishLine"
+        android:layout_width="15dp"
+        android:layout_height="300dp"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="20dp"
+        android:background="#FF0000" />
+
+    <ImageView
+        android:id="@+id/car1"
+        android:layout_width="80dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="125dp"
+        android:src="@drawable/car1" />
+
+    <ImageView
+        android:id="@+id/car2"
+        android:layout_width="80dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="240dp"
+        android:src="@drawable/car2" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="20dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="10dp"
+        android:background="#2D3748">
+
+        <Button
+            android:id="@+id/btnCar1"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="10dp"
+            android:text="УСКОРИТЬ\nПОЛИЦЕЙСКУЮ"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:background="#AAAAAA"
+            android:onClick="onCar1Click" />
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="СТАРТ"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:background="#3182CE"
+            android:onClick="onStartClick" />
+
+        <Button
+            android:id="@+id/btnCar2"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:text="УСКОРИТЬ\nФИОЛЕТОВУЮ"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:background="#D69E2E"
+            android:visibility="gone"
+            android:onClick="onCar2Click" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="15dp"
+        android:background="#4A5568">
+
+        <Switch
+            android:id="@+id/switchGameMode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Один игрок"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:checked="true" />
+
+        <TextView
+            android:id="@+id/tvCounter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="30dp"
+            android:text="Нажатий: 0"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="30dp"
+            android:text="Режим одного игрока"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</RelativeLayout>
